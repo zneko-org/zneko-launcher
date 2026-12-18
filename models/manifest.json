@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "models": {
+    "3ds.glb": {
+      "sha256": "7180c4559e31059465ee5ee8fd920bc1c957785e7d976e833eee21224a6b0ead",
+      "size": 316628
+    },
+    "disc.glb": {
+      "sha256": "f5e3d2b594976615fdb4653d6330ce15a27b1142fdc33be31dca00f9a22e40b3",
+      "size": 357784
+    },
+    "ds.glb": {
+      "sha256": "2d2587427221c1e22a6047aac104a663c72962e40802cc1d6d9f9ee064ce28b9",
+      "size": 361008
+    },
+    "gb.glb": {
+      "sha256": "4f6ada5bd7d202de5e2c6805bf5475c705eccbc16d9ae5d499dc4f5747e3a069",
+      "size": 533112
+    },
+    "gba.glb": {
+      "sha256": "596b6d5f1d897ce1186b13f8b3266e7760a8d63ec0ecaf2cce37dc8209f81636",
+      "size": 322872
+    },
+    "md.glb": {
+      "sha256": "ba296783b07c9a5c07849db957cf78b64aa6f8a09eab828a3a36983c50dd3eb5",
+      "size": 445412
+    },
+    "nes.glb": {
+      "sha256": "c1bfe99e6dd8df90587dcdabe0213ac9dac4677754cdc0b014dc2949b8723ed7",
+      "size": 589072
+    },
+    "n64.glb": {
+      "sha256": "6a3346746ba852c5ef18ffcfd1b295fb7b4dc2b340c373dff8cbcc7950030a98",
+      "size": 477324
+    },
+    "psp.glb": {
+      "sha256": "df4dcc0b003f4798eb5c29d6e0738f8ab32f6acc7f3f50a67bd1cd1d137fb4e2",
+      "size": 375076
+    },
+    "snes.glb": {
+      "sha256": "33b8bff777dbd07edb8ecbafa559b1cda37a6bdc3254106e7708e2a8fa437821",
+      "size": 591540
+    },
+    "snes-pal.glb": {
+      "sha256": "c54ed9d228b705f241b8f23966f260cf010ed8f194e7e1082206bf56a19cf3b8",
+      "size": 576316
+    },
+    "switch.glb": {
+      "sha256": "cc0437df6ac63249953bc806262f5eb6b7b92a07a223f98aa9c796570ee37b9f",
+      "size": 182408
+    },
+    "gbc.glb": {
+      "sha256": "5bdfe588e8effa8a179debf4900d2a4e81b0c9e19d310265e480fbdfd67928e2",
+      "size": 374284
+    },
+    "sms.glb": {
+      "sha256": "feb9815edf768b609627c8b8b56ab0c4c6357b766533715f41a59b1d4349ef1f",
+      "size": 314624
+    },
+    "gg.glb": {
+      "sha256": "4b10cc51e41e4cd5d2eeeb278a0a19cbb955826e6b9e1f2032a259d7681eed46",
+      "size": 674424
+    },
+    "tg16.glb": {
+      "sha256": "5e586122f6689ea66da4cdaa995762260154fc19444958011ee8247fea07d242",
+      "size": 194872
+    },
+    "vita.glb": {
+      "sha256": "f1d16d7d53c179e3de5035b1abfe9b1c1d74e119f4e3e8d87e749ceb4f80889b",
+      "size": 297740
+    },
+    "switch2.glb": {
+      "sha256": "d5cfbc2a085f0ffe38966943e42b04926641456ddcde9ce20d5e9c7b991cc353",
+      "size": 179308
+    }
+  }
+}
