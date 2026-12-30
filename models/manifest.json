@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "models": {
+    "3ds.glb": {
+      "sha256": "7180c4559e31059465ee5ee8fd920bc1c957785e7d976e833eee21224a6b0ead",
+      "size": 316628
+    },
+    "disc.glb": {
+      "sha256": "f5e3d2b594976615fdb4653d6330ce15a27b1142fdc33be31dca00f9a22e40b3",
+      "size": 357784
+    },
+    "ds.glb": {
+      "sha256": "2d2587427221c1e22a6047aac104a663c72962e40802cc1d6d9f9ee064ce28b9",
+      "size": 361008
+    },
+    "gb.glb": {
+      "sha256": "4f6ada5bd7d202de5e2c6805bf5475c705eccbc16d9ae5d499dc4f5747e3a069",
+      "size": 533112
+    },
+    "gba.glb": {
+      "sha256": "596b6d5f1d897ce1186b13f8b3266e7760a8d63ec0ecaf2cce37dc8209f81636",
+      "size": 322872
+    },
+    "md.glb": {
+      "sha256": "ba296783b07c9a5c07849db957cf78b64aa6f8a09eab828a3a36983c50dd3eb5",
+      "size": 445412
+    },
+    "nes.glb": {
+      "sha256": "c1bfe99e6dd8df90587dcdabe0213ac9dac4677754cdc0b014dc2949b8723ed7",
+      "size": 589072
+    },
+    "n64.glb": {
+      "sha256": "6a3346746ba852c5ef18ffcfd1b295fb7b4dc2b340c373dff8cbcc7950030a98",
+      "size": 477324
+    },
+    "psp.glb": {
+      "sha256": "df4dcc0b003f4798eb5c29d6e0738f8ab32f6acc7f3f50a67bd1cd1d137fb4e2",
+      "size": 375076
+    },
+    "snes.glb": {
+      "sha256": "33b8bff777dbd07edb8ecbafa559b1cda37a6bdc3254106e7708e2a8fa437821",
+      "size": 591540
+    },
+    "snes-pal.glb": {
+      "sha256": "c54ed9d228b705f241b8f23966f260cf010ed8f194e7e1082206bf56a19cf3b8",
+      "size": 576316
+    },
+    "switch.glb": {
+      "sha256": "cc0437df6ac63249953bc806262f5eb6b7b92a07a223f98aa9c796570ee37b9f",
+      "size": 182408
+    },
+    "gbc.glb": {
+      "sha256": "5bdfe588e8effa8a179debf4900d2a4e81b0c9e19d310265e480fbdfd67928e2",
+      "size": 374284
+    },
+    "sms.glb": {
+      "sha256": "feb9815edf768b609627c8b8b56ab0c4c6357b766533715f41a59b1d4349ef1f",
+      "size": 314624
+    },
+    "gg.glb": {
+      "sha256": "4b10cc51e41e4cd5d2eeeb278a0a19cbb955826e6b9e1f2032a259d7681eed46",
+      "size": 674424
+    },
+    "tg16.glb": {
+      "sha256": "5e586122f6689ea66da4cdaa995762260154fc19444958011ee8247fea07d242",
+      "size": 194872
+    },
+    "vita.glb": {
+      "sha256": "f1d16d7d53c179e3de5035b1abfe9b1c1d74e119f4e3e8d87e749ceb4f80889b",
+      "size": 297740
+    },
+    "switch2.glb": {
+      "sha256": "d5cfbc2a085f0ffe38966943e42b04926641456ddcde9ce20d5e9c7b991cc353",
+      "size": 179308
+    },
+    "floppy35.glb": {
+      "sha256": "02078b46c81586a9ce4e289531d4df397ee3fb8c6322e81d7e99fd3b80d71804",
+      "size": 561164
+    },
+    "cassette.glb": {
+      "sha256": "2eb43264861947ad6b84fcebb87f4a6b15b26f71f7ad462aa56e1fffa32cb220",
+      "size": 845252
+    },
+    "cpc.glb": {
+      "sha256": "b92db389afac33d4285e8ccb22b0da754725b883a68d68fd6c1ebbd56c23044e",
+      "size": 703116
+    },
+    "floppy525.glb": {
+      "sha256": "771f298864b1db1462c237a3fa4918361ebe7d769596d1835389d9b8a47d20ef",
+      "size": 460860
+    },
+    "fc.glb": {
+      "sha256": "6e54ba6649baa6446cedfe3c826f5422442c2be9944423ee0a562121669440b0",
+      "size": 435776
+    },
+    "2600.glb": {
+      "sha256": "2dcbf2911b52ff850dbb78459854f16da9cbfc14706e2a9c408ecb537b547713",
+      "size": 202784
+    },
+    "fds.glb": {
+      "sha256": "c95629674ebc8188b797a54c9b9c8279761fb9a55dbd704b5a475fd6808e3710",
+      "size": 415336
+    },
+    "neogeo.glb": {
+      "sha256": "a8ba9e3fa7c5859260db38180eb4771f95862e6bc276eb9e144033fb700ccfab",
+      "size": 1028836
+    },
+    "cv.glb": {
+      "sha256": "be0bd22a6507288b966d0cc9f917191ab1cc0b218ef0791d81d8c2f664e73df3",
+      "size": 486204
+    },
+    "ws.glb": {
+      "sha256": "e0968d157d24b2b7512189d69cd6321913ac67f357b2c79b01bb067eb8ba8953",
+      "size": 544208
+    },
+    "ngpc.glb": {
+      "sha256": "4e7acc466477aed405e1fb681264fb9689caed74fca93d8e137caa105979e203",
+      "size": 613392
+    },
+    "lynx.glb": {
+      "sha256": "759b9f085b7d509980b31ddf016bef081bfb84b0b05504d4b279db858e9a4e9a",
+      "size": 203436
+    },
+    "32x.glb": {
+      "sha256": "7cc88fc19a0ed75bd376faa4cc7c745b891f06ddb493f79b7a98dabc1606d518",
+      "size": 1331624
+    },
+    "vb.glb": {
+      "sha256": "64de0b9124a53c3bcdf071ac7c90b30fdd5d5998d8e197753af6135e5fb62639",
+      "size": 1150348
+    },
+    "intv.glb": {
+      "sha256": "20a921137f05986dbe698f25e30907e1578f600ac399f50ca4af9e5b460bdb56",
+      "size": 612924
+    },
+    "jag.glb": {
+      "sha256": "0a5a276e9c72fb5ab0b59b95e458b91f98d1f900b778e5af7e18eaadb74087b8",
+      "size": 815848
+    },
+    "pico8.glb": {
+      "sha256": "971fb4841fe81854d1487f58bf3eb63b62dfa61915e59e6216876ce537f6d659",
+      "size": 422812
+    },
+    "tic80.glb": {
+      "sha256": "1e6d7ec5c2e273795a6dc239bb770b4c8bcf476a05ecd5536b0b3b01e8db4bc4",
+      "size": 430472
+    },
+    "5200.glb": {
+      "sha256": "254e033a496a2873591503ac0d33fbeac79ae24053432ba3708b2b2482c38972",
+      "size": 536164
+    },
+    "pico.glb": {
+      "sha256": "bfafa6019b64de7972cd0af13c3a79693b3422b9a74223fb457842f2da3192bf",
+      "size": 826136
+    },
+    "mo2.glb": {
+      "sha256": "6c7bdba8ec03e2785a5266197e79287bf9681893c83a2672f12a546152f68653",
+      "size": 375448
+    },
+    "sg1k.glb": {
+      "sha256": "1add62fa31d33f5b78888bc12551ee5dba5f973e811f884ceff5c38fbae46b34",
+      "size": 649844
+    },
+    "vect.glb": {
+      "sha256": "0288f785b29bc31a3609d08399501f4418bd6f76b64c2a989e3e295d59f2b9c4",
+      "size": 585488
+    },
+    "wsv.glb": {
+      "sha256": "f18301cf47c0855b536997c5d5ab66f687212331e45a99ccaf15057298bcc4f5",
+      "size": 372860
+    },
+    "a2001.glb": {
+      "sha256": "7546e0b7158b19b8cc25f1a8d10fa3464b1752c6f097b1d397abe68eb5dbdb1d",
+      "size": 370576
+    },
+    "mini.glb": {
+      "sha256": "0f69300abd7c1194ac21452f64b17b5901281beedeed806760909cf2713a21b4",
+      "size": 632540
+    },
+    "vc4k.glb": {
+      "sha256": "79deb53ec913f3ef44ce0f4fdc0ac83b263f9807b7e8c0abb97ef2133905130b",
+      "size": 225540
+    },
+    "chf.glb": {
+      "sha256": "3df9b4dcdac11f81ca81b7b60699b6a30036bcabdbf3aa59188956b5f54b956a",
+      "size": 576272
+    },
+    "aw.glb": {
+      "sha256": "c5b567778107aef709d6220a7a431687e82dc1d05685d7e6dbab4f7b8f30eb7a",
+      "size": 591376
+    },
+    "duck.glb": {
+      "sha256": "150a5a5dd162396ae8e7d71c7a81bd5a964edd467797959ae0ea46bba3093d51",
+      "size": 486780
+    },
+    "mark3.glb": {
+      "sha256": "0c72a5169bcd964dffe72eea52600cbd9df6a40326387ab7e4bb01302cb6c2ac",
+      "size": 823996
+    },
+    "md-jp.glb": {
+      "sha256": "539ed3975b778b4f99f3a25c897e1c09ef9cad1690b8bc26b8cba29bb43679ab",
+      "size": 957180
+    }
+  }
+}
